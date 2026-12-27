@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "terrascope"
+version = "0.1.0"
+description = "Land-cover classification from Sentinel-2, with untrained code for segmentation and change detection"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+  "torch>=2.4", "torchvision>=0.19", "numpy>=1.26", "scipy>=1.13", "scikit-learn>=1.5",
+  "rasterio>=1.4", "geopandas>=1.0", "shapely>=2.0", "pyproj>=3.6",
+  "affine>=3.0", "pandas>=2.2", "pyyaml>=6.0", "pillow>=10.3", "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115", "uvicorn[standard]>=0.30", "python-multipart>=0.0.12", "pydantic-settings>=2.4"]
+notebooks = ["nbformat>=5.10", "nbclient>=0.10", "ipykernel>=6.29"]
+earthengine = ["earthengine-api>=1.0", "openpyxl>=3.1"]
+dev = ["pytest>=8.3", "httpx>=0.27", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "backend/tests"]
+pythonpath = ["backend", "tests"]
+markers = [
+  "realdata: needs a downloaded dataset; skipped when it is missing",
+]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["notebooks", "kaggle"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "N"]
+ignore = ["S101", "S311", "N812", "N803", "N806"]
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+"backend/tests/*" = ["S"]

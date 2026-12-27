@@ -1,0 +1,11 @@
+# docker compose up --build, then open http://localhost:8080
+services:
+  api:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    volumes:
+      - ./artifacts:/srv/artifacts
+      - ./experiments:/srv/experiments:ro
+  web:
+    build: frontend
+    ports: ["8080:80"]
+    depends_on: [api]
