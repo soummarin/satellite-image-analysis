@@ -1,0 +1,62 @@
+[
+  {
+    "name": "AnnualCrop_1003",
+    "file": "AnnualCrop_1003.tif",
+    "reference_label": "AnnualCrop",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "Forest_1003",
+    "file": "Forest_1003.tif",
+    "reference_label": "Forest",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "HerbaceousVegetation_1008",
+    "file": "HerbaceousVegetation_1008.tif",
+    "reference_label": "HerbaceousVegetation",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "Highway_10",
+    "file": "Highway_10.tif",
+    "reference_label": "Highway",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "Industrial_10",
+    "file": "Industrial_10.tif",
+    "reference_label": "Industrial",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "Pasture_1005",
+    "file": "Pasture_1005.tif",
+    "reference_label": "Pasture",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "PermanentCrop_10",
+    "file": "PermanentCrop_10.tif",
+    "reference_label": "PermanentCrop",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "Residential_10",
+    "file": "Residential_10.tif",
+    "reference_label": "Residential",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "River_100",
+    "file": "River_100.tif",
+    "reference_label": "River",
+    "note": "EuroSAT patch from the spatial test split"
+  },
+  {
+    "name": "SeaLake_100",
+    "file": "SeaLake_100.tif",
+    "reference_label": "SeaLake",
+    "note": "EuroSAT patch from the spatial test split"
+  }
+]

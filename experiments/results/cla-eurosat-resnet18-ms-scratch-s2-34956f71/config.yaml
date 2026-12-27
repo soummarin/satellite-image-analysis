@@ -1,0 +1,30 @@
+tag: cpu_cls_leakage
+device: auto
+seed: 2
+split: random_v1
+bands: ms
+hold_out: null
+image_size: 64
+gsd_m: 10
+level: L1C
+model:
+  arch: resnet18
+  init: scratch
+  dropout: 0.2
+train:
+  epochs: 6
+  batch_size: 64
+  accumulate: 1
+  lr: 0.001
+  weight_decay: 0.05
+  augment: true
+  class_weights: false
+  dice: 0.0
+  crop: 256
+  crops_per_image: 1
+  limit: 4000
+  val_limit: 1500
+  amp: true
+  num_workers: 0
+task: classification
+dataset: eurosat_ms

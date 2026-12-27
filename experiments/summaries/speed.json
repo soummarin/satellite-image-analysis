@@ -1,0 +1,54 @@
+{
+  "hardware": {
+    "device": "cpu",
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "torch": "2.16.0+cu132",
+    "cpu_count": 2
+  },
+  "batch": 64,
+  "rows": [
+    {
+      "arch": "small_cnn",
+      "bands": "rgb",
+      "train_per_second": 221.0,
+      "infer_per_second": 554.8,
+      "parameters": 391466
+    },
+    {
+      "arch": "small_cnn",
+      "bands": "ms",
+      "train_per_second": 196.8,
+      "infer_per_second": 352.4,
+      "parameters": 393482
+    },
+    {
+      "arch": "resnet18",
+      "bands": "rgb",
+      "train_per_second": 94.8,
+      "infer_per_second": 337.8,
+      "parameters": 11181642
+    },
+    {
+      "arch": "resnet18",
+      "bands": "ms",
+      "train_per_second": 107.0,
+      "infer_per_second": 373.0,
+      "parameters": 11203594
+    },
+    {
+      "arch": "efficientnet_b0",
+      "bands": "rgb",
+      "train_per_second": 95.8,
+      "infer_per_second": 576.9,
+      "parameters": 4020358
+    },
+    {
+      "arch": "efficientnet_b0",
+      "bands": "ms",
+      "train_per_second": 98.3,
+      "infer_per_second": 545.0,
+      "parameters": 4022374
+    }
+  ]
+}

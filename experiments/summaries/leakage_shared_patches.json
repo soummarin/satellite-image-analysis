@@ -1,0 +1,49 @@
+{
+  "kind": "re-analysis of stored predictions; no new training or inference",
+  "arch": "resnet18",
+  "bands": "ms",
+  "patches": 1094,
+  "macro_f1": {
+    "spatial": {
+      "mean": 0.8594791623611752,
+      "std": 0.0029171355888454966,
+      "values": [
+        0.8597,
+        0.86228,
+        0.85646
+      ]
+    },
+    "random": {
+      "mean": 0.8845316836188641,
+      "std": 0.008526031957910143,
+      "values": [
+        0.89052,
+        0.88831,
+        0.87477
+      ]
+    }
+  },
+  "random_minus_spatial": {
+    "difference": 0.025052521257688976,
+    "low": 0.003650689090239292,
+    "high": 0.04661504428656428,
+    "groups": 193,
+    "seeds": [
+      3,
+      3
+    ],
+    "conclusive": true
+  },
+  "run_ids": {
+    "spatial": [
+      "cla-eurosat-resnet18-ms-scratch-s0-ef36a05e",
+      "cla-eurosat-resnet18-ms-scratch-s1-da9f779d",
+      "cla-eurosat-resnet18-ms-scratch-s2-7d465976"
+    ],
+    "random": [
+      "cla-eurosat-resnet18-ms-scratch-s0-0f780088",
+      "cla-eurosat-resnet18-ms-scratch-s1-8e964fc8",
+      "cla-eurosat-resnet18-ms-scratch-s2-34956f71"
+    ]
+  }
+}

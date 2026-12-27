@@ -1,0 +1,203 @@
+{
+  "patches": 27000,
+  "rejected": [],
+  "per_class": {
+    "AnnualCrop": 3000,
+    "Forest": 3000,
+    "HerbaceousVegetation": 3000,
+    "Residential": 3000,
+    "SeaLake": 3000,
+    "Highway": 2500,
+    "Industrial": 2500,
+    "PermanentCrop": 2500,
+    "River": 2500,
+    "Pasture": 2000
+  },
+  "crs": {
+    "EPSG:32631": 6318,
+    "EPSG:32632": 5620,
+    "EPSG:32630": 4975,
+    "EPSG:32633": 4391,
+    "EPSG:32634": 2284,
+    "EPSG:32635": 1905,
+    "EPSG:32629": 988,
+    "EPSG:32636": 424,
+    "EPSG:32627": 50,
+    "EPSG:32628": 45
+  },
+  "pixel_m": [
+    9.923677661538553,
+    10.07658512307725
+  ],
+  "duplicate_footprints": 0,
+  "band_mean_dn": {
+    "B01": 1349.3,
+    "B02": 1113.6,
+    "B03": 1038.6,
+    "B04": 940.0,
+    "B05": 1191.0,
+    "B06": 1997.6,
+    "B07": 2371.2,
+    "B08": 2297.8,
+    "B8A": 2596.4,
+    "B09": 726.1,
+    "B10": 12.0,
+    "B11": 1805.2,
+    "B12": 1106.5
+  },
+  "splits": {
+    "spatial_v1": {
+      "counts": {
+        "train": 14817,
+        "test": 5400,
+        "val": 5186,
+        "buffer": 1597
+      },
+      "val": {
+        "min_km": 5.001,
+        "median_km": 30.091,
+        "touching_share": 0.0,
+        "within_5km_share": 0.0
+      },
+      "test": {
+        "min_km": 5.003,
+        "median_km": 27.742,
+        "touching_share": 0.0,
+        "within_5km_share": 0.0
+      },
+      "classes": {
+        "AnnualCrop": {
+          "buffer": 209,
+          "test": 600,
+          "train": 1604,
+          "val": 587
+        },
+        "Forest": {
+          "buffer": 105,
+          "test": 600,
+          "train": 1714,
+          "val": 581
+        },
+        "HerbaceousVegetation": {
+          "buffer": 197,
+          "test": 600,
+          "train": 1655,
+          "val": 548
+        },
+        "Highway": {
+          "buffer": 103,
+          "test": 500,
+          "train": 1416,
+          "val": 481
+        },
+        "Industrial": {
+          "buffer": 146,
+          "test": 500,
+          "train": 1385,
+          "val": 469
+        },
+        "Pasture": {
+          "buffer": 116,
+          "test": 400,
+          "train": 1096,
+          "val": 388
+        },
+        "PermanentCrop": {
+          "buffer": 143,
+          "test": 500,
+          "train": 1368,
+          "val": 489
+        },
+        "Residential": {
+          "buffer": 153,
+          "test": 600,
+          "train": 1669,
+          "val": 578
+        },
+        "River": {
+          "buffer": 134,
+          "test": 500,
+          "train": 1390,
+          "val": 476
+        },
+        "SeaLake": {
+          "buffer": 291,
+          "test": 600,
+          "train": 1520,
+          "val": 589
+        }
+      }
+    },
+    "random_v1": {
+      "counts": {
+        "train": 16200,
+        "val": 5400,
+        "test": 5400
+      },
+      "val": {
+        "min_km": 0.007,
+        "median_km": 1.171,
+        "touching_share": 0.4031,
+        "within_5km_share": 0.908
+      },
+      "test": {
+        "min_km": 0.01,
+        "median_km": 1.184,
+        "touching_share": 0.3957,
+        "within_5km_share": 0.9072
+      },
+      "classes": {
+        "AnnualCrop": {
+          "test": 601,
+          "train": 1790,
+          "val": 609
+        },
+        "Forest": {
+          "test": 602,
+          "train": 1800,
+          "val": 598
+        },
+        "HerbaceousVegetation": {
+          "test": 600,
+          "train": 1794,
+          "val": 606
+        },
+        "Highway": {
+          "test": 533,
+          "train": 1493,
+          "val": 474
+        },
+        "Industrial": {
+          "test": 495,
+          "train": 1509,
+          "val": 496
+        },
+        "Pasture": {
+          "test": 406,
+          "train": 1191,
+          "val": 403
+        },
+        "PermanentCrop": {
+          "test": 520,
+          "train": 1495,
+          "val": 485
+        },
+        "Residential": {
+          "test": 560,
+          "train": 1849,
+          "val": 591
+        },
+        "River": {
+          "test": 494,
+          "train": 1481,
+          "val": 525
+        },
+        "SeaLake": {
+          "test": 589,
+          "train": 1798,
+          "val": 613
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1359 @@
+{
+  "scope": "reduced",
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "train_samples": 4000,
+  "epochs": 6,
+  "test_samples": 5400,
+  "test_blocks": 256,
+  "models": [
+    {
+      "arch": "efficientnet_b0",
+      "bands": "ms",
+      "init": "scratch",
+      "seeds": 3,
+      "run_ids": [
+        "cla-eurosat-efficientnet_b0-ms-scratch-s0-cb0fee9a",
+        "cla-eurosat-efficientnet_b0-ms-scratch-s1-5bebc4f6",
+        "cla-eurosat-efficientnet_b0-ms-scratch-s2-13f917be"
+      ],
+      "parameters": 4022374,
+      "train_samples": 4000,
+      "checkpoint_mb": 16.4,
+      "accuracy": {
+        "mean": 0.811358024691358,
+        "std": 0.002906483300492215,
+        "values": [
+          0.80907,
+          0.81463,
+          0.81037
+        ]
+      },
+      "macro_precision": {
+        "mean": 0.8097249240454506,
+        "std": 0.0038700072979284254,
+        "values": [
+          0.80808,
+          0.81415,
+          0.80695
+        ]
+      },
+      "macro_recall": {
+        "mean": 0.8050888888888889,
+        "std": 0.0022605513912744993,
+        "values": [
+          0.80255,
+          0.80688,
+          0.80583
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.8059351221478094,
+        "std": 0.002818773213520529,
+        "values": [
+          0.80366,
+          0.80909,
+          0.80505
+        ]
+      },
+      "weighted_f1": {
+        "mean": 0.8121905861699804,
+        "std": 0.003831275379552003,
+        "values": [
+          0.80942,
+          0.81656,
+          0.81058
+        ]
+      },
+      "per_class_f1": {
+        "AnnualCrop": 0.782,
+        "Forest": 0.9604,
+        "HerbaceousVegetation": 0.7127,
+        "Highway": 0.6516,
+        "Industrial": 0.86,
+        "Pasture": 0.7221,
+        "PermanentCrop": 0.6329,
+        "Residential": 0.842,
+        "River": 0.9096,
+        "SeaLake": 0.9875
+      },
+      "confusion": [
+        [
+          1363,
+          33,
+          50,
+          45,
+          0,
+          123,
+          174,
+          3,
+          5,
+          4
+        ],
+        [
+          0,
+          1760,
+          13,
+          3,
+          0,
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          86,
+          7,
+          1233,
+          25,
+          5,
+          11,
+          353,
+          70,
+          8,
+          2
+        ],
+        [
+          78,
+          6,
+          91,
+          977,
+          36,
+          59,
+          91,
+          117,
+          45,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          108,
+          1265,
+          0,
+          0,
+          96,
+          27,
+          0
+        ],
+        [
+          44,
+          55,
+          84,
+          47,
+          1,
+          834,
+          130,
+          0,
+          5,
+          0
+        ],
+        [
+          112,
+          0,
+          129,
+          132,
+          4,
+          46,
+          1057,
+          17,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          44,
+          60,
+          122,
+          5,
+          35,
+          1529,
+          5,
+          0
+        ],
+        [
+          3,
+          4,
+          11,
+          102,
+          8,
+          8,
+          0,
+          0,
+          1354,
+          10
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          26,
+          1772
+        ]
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "bands": "rgb",
+      "init": "scratch",
+      "seeds": 3,
+      "run_ids": [
+        "cla-eurosat-efficientnet_b0-rgb-scratch-s0-abae6efe",
+        "cla-eurosat-efficientnet_b0-rgb-scratch-s1-bbffef8c",
+        "cla-eurosat-efficientnet_b0-rgb-scratch-s2-04b1d529"
+      ],
+      "parameters": 4020358,
+      "train_samples": 4000,
+      "checkpoint_mb": 16.4,
+      "accuracy": {
+        "mean": 0.6664814814814815,
+        "std": 0.007777777777777797,
+        "values": [
+          0.67537,
+          0.66315,
+          0.66093
+        ]
+      },
+      "macro_precision": {
+        "mean": 0.6651854910129745,
+        "std": 0.010454511869172614,
+        "values": [
+          0.67701,
+          0.65716,
+          0.66139
+        ]
+      },
+      "macro_recall": {
+        "mean": 0.6637777777777778,
+        "std": 0.009224941031629236,
+        "values": [
+          0.67442,
+          0.65892,
+          0.658
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.6568136933736899,
+        "std": 0.008816502155981938,
+        "values": [
+          0.66638,
+          0.64901,
+          0.65505
+        ]
+      },
+      "weighted_f1": {
+        "mean": 0.6632673450453767,
+        "std": 0.0073425180206540585,
+        "values": [
+          0.67089,
+          0.65624,
+          0.66268
+        ]
+      },
+      "per_class_f1": {
+        "AnnualCrop": 0.7223,
+        "Forest": 0.8437,
+        "HerbaceousVegetation": 0.5212,
+        "Highway": 0.3442,
+        "Industrial": 0.819,
+        "Pasture": 0.6839,
+        "PermanentCrop": 0.4831,
+        "Residential": 0.8246,
+        "River": 0.5789,
+        "SeaLake": 0.7556
+      },
+      "confusion": [
+        [
+          1306,
+          13,
+          64,
+          8,
+          0,
+          145,
+          140,
+          3,
+          86,
+          35
+        ],
+        [
+          0,
+          1657,
+          7,
+          1,
+          0,
+          69,
+          0,
+          0,
+          17,
+          49
+        ],
+        [
+          53,
+          4,
+          865,
+          110,
+          27,
+          2,
+          549,
+          107,
+          75,
+          8
+        ],
+        [
+          86,
+          6,
+          78,
+          456,
+          50,
+          105,
+          235,
+          74,
+          408,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          129,
+          1235,
+          0,
+          3,
+          68,
+          62,
+          0
+        ],
+        [
+          31,
+          29,
+          82,
+          5,
+          3,
+          928,
+          68,
+          0,
+          48,
+          6
+        ],
+        [
+          139,
+          0,
+          272,
+          151,
+          33,
+          26,
+          810,
+          9,
+          60,
+          0
+        ],
+        [
+          0,
+          0,
+          38,
+          137,
+          148,
+          4,
+          2,
+          1448,
+          23,
+          0
+        ],
+        [
+          91,
+          23,
+          30,
+          153,
+          17,
+          196,
+          46,
+          3,
+          934,
+          7
+        ],
+        [
+          109,
+          396,
+          81,
+          0,
+          3,
+          39,
+          0,
+          0,
+          14,
+          1158
+        ]
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "bands": "ms",
+      "init": "scratch",
+      "seeds": 3,
+      "run_ids": [
+        "cla-eurosat-resnet18-ms-scratch-s0-ef36a05e",
+        "cla-eurosat-resnet18-ms-scratch-s1-da9f779d",
+        "cla-eurosat-resnet18-ms-scratch-s2-7d465976"
+      ],
+      "parameters": 11203594,
+      "train_samples": 4000,
+      "checkpoint_mb": 44.9,
+      "accuracy": {
+        "mean": 0.8642592592592592,
+        "std": 0.005934600132948934,
+        "values": [
+          0.85815,
+          0.87,
+          0.86463
+        ]
+      },
+      "macro_precision": {
+        "mean": 0.8624753234138604,
+        "std": 0.005174818247170783,
+        "values": [
+          0.85753,
+          0.86786,
+          0.86204
+        ]
+      },
+      "macro_recall": {
+        "mean": 0.8598499999999999,
+        "std": 0.004983416944672105,
+        "values": [
+          0.85488,
+          0.86485,
+          0.85982
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.8603297829825186,
+        "std": 0.005291146812585738,
+        "values": [
+          0.85513,
+          0.86571,
+          0.86014
+        ]
+      },
+      "weighted_f1": {
+        "mean": 0.8643391161284443,
+        "std": 0.0055357101036286336,
+        "values": [
+          0.859,
+          0.87006,
+          0.86396
+        ]
+      },
+      "per_class_f1": {
+        "AnnualCrop": 0.8169,
+        "Forest": 0.9701,
+        "HerbaceousVegetation": 0.7915,
+        "Highway": 0.7366,
+        "Industrial": 0.9272,
+        "Pasture": 0.834,
+        "PermanentCrop": 0.6738,
+        "Residential": 0.9219,
+        "River": 0.9391,
+        "SeaLake": 0.9919
+      },
+      "confusion": [
+        [
+          1468,
+          39,
+          24,
+          41,
+          0,
+          52,
+          173,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          1782,
+          3,
+          6,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          106,
+          8,
+          1431,
+          69,
+          17,
+          11,
+          118,
+          30,
+          9,
+          1
+        ],
+        [
+          83,
+          8,
+          70,
+          1162,
+          37,
+          30,
+          49,
+          41,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          64,
+          1400,
+          0,
+          0,
+          30,
+          6,
+          0
+        ],
+        [
+          11,
+          36,
+          80,
+          21,
+          0,
+          985,
+          64,
+          0,
+          3,
+          0
+        ],
+        [
+          126,
+          0,
+          161,
+          170,
+          2,
+          48,
+          978,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          64,
+          63,
+          0,
+          21,
+          1641,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          31,
+          58,
+          1,
+          27,
+          0,
+          0,
+          1379,
+          3
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          1775
+        ]
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "bands": "rgb",
+      "init": "scratch",
+      "seeds": 3,
+      "run_ids": [
+        "cla-eurosat-resnet18-rgb-scratch-s0-75d552da",
+        "cla-eurosat-resnet18-rgb-scratch-s1-2a63ec68",
+        "cla-eurosat-resnet18-rgb-scratch-s2-41aee653"
+      ],
+      "parameters": 11181642,
+      "train_samples": 4000,
+      "checkpoint_mb": 44.8,
+      "accuracy": {
+        "mean": 0.7542592592592592,
+        "std": 0.006697459748157442,
+        "values": [
+          0.75352,
+          0.7613,
+          0.74796
+        ]
+      },
+      "macro_precision": {
+        "mean": 0.7477669576542967,
+        "std": 0.008015755567697824,
+        "values": [
+          0.74537,
+          0.75671,
+          0.74123
+        ]
+      },
+      "macro_recall": {
+        "mean": 0.7496277777777777,
+        "std": 0.007394918174991149,
+        "values": [
+          0.74815,
+          0.75765,
+          0.74308
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.745454300460144,
+        "std": 0.006793273220758998,
+        "values": [
+          0.74401,
+          0.75285,
+          0.7395
+        ]
+      },
+      "weighted_f1": {
+        "mean": 0.751872029781182,
+        "std": 0.006571778447715633,
+        "values": [
+          0.75016,
+          0.75913,
+          0.74633
+        ]
+      },
+      "per_class_f1": {
+        "AnnualCrop": 0.7696,
+        "Forest": 0.9046,
+        "HerbaceousVegetation": 0.5767,
+        "Highway": 0.5663,
+        "Industrial": 0.8874,
+        "Pasture": 0.7312,
+        "PermanentCrop": 0.5586,
+        "Residential": 0.9154,
+        "River": 0.6523,
+        "SeaLake": 0.893
+      },
+      "confusion": [
+        [
+          1418,
+          9,
+          52,
+          29,
+          2,
+          67,
+          96,
+          0,
+          69,
+          58
+        ],
+        [
+          0,
+          1679,
+          3,
+          8,
+          0,
+          73,
+          0,
+          0,
+          18,
+          19
+        ],
+        [
+          39,
+          2,
+          921,
+          131,
+          49,
+          5,
+          491,
+          99,
+          51,
+          12
+        ],
+        [
+          89,
+          2,
+          107,
+          818,
+          68,
+          48,
+          163,
+          35,
+          165,
+          5
+        ],
+        [
+          5,
+          0,
+          4,
+          24,
+          1435,
+          0,
+          0,
+          19,
+          13,
+          0
+        ],
+        [
+          32,
+          48,
+          47,
+          18,
+          0,
+          907,
+          107,
+          0,
+          33,
+          8
+        ],
+        [
+          106,
+          0,
+          204,
+          128,
+          80,
+          29,
+          925,
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          22,
+          15,
+          86,
+          1,
+          2,
+          1650,
+          24,
+          0
+        ],
+        [
+          116,
+          20,
+          34,
+          218,
+          14,
+          135,
+          28,
+          2,
+          926,
+          7
+        ],
+        [
+          80,
+          152,
+          0,
+          0,
+          0,
+          16,
+          0,
+          0,
+          12,
+          1540
+        ]
+      ]
+    },
+    {
+      "arch": "small_cnn",
+      "bands": "ms",
+      "init": "scratch",
+      "seeds": 3,
+      "run_ids": [
+        "cla-eurosat-small_cnn-ms-scratch-s0-89222aaf",
+        "cla-eurosat-small_cnn-ms-scratch-s1-4644a723",
+        "cla-eurosat-small_cnn-ms-scratch-s2-62185aa7"
+      ],
+      "parameters": 393482,
+      "train_samples": 4000,
+      "checkpoint_mb": 1.6,
+      "accuracy": {
+        "mean": 0.8866049382716049,
+        "std": 0.00800876862837502,
+        "values": [
+          0.87815,
+          0.89407,
+          0.88759
+        ]
+      },
+      "macro_precision": {
+        "mean": 0.8834644000559454,
+        "std": 0.008079728417665057,
+        "values": [
+          0.87462,
+          0.89046,
+          0.88531
+        ]
+      },
+      "macro_recall": {
+        "mean": 0.8817722222222222,
+        "std": 0.0089262617118337,
+        "values": [
+          0.87225,
+          0.88995,
+          0.88312
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.8818256032041655,
+        "std": 0.008600171031454402,
+        "values": [
+          0.8726,
+          0.88963,
+          0.88325
+        ]
+      },
+      "weighted_f1": {
+        "mean": 0.8854122367058782,
+        "std": 0.008121942469440702,
+        "values": [
+          0.87667,
+          0.89273,
+          0.88684
+        ]
+      },
+      "per_class_f1": {
+        "AnnualCrop": 0.8453,
+        "Forest": 0.9713,
+        "HerbaceousVegetation": 0.8357,
+        "Highway": 0.8268,
+        "Industrial": 0.9177,
+        "Pasture": 0.8495,
+        "PermanentCrop": 0.7179,
+        "Residential": 0.9259,
+        "River": 0.9361,
+        "SeaLake": 0.992
+      },
+      "confusion": [
+        [
+          1571,
+          25,
+          33,
+          16,
+          2,
+          22,
+          129,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1791,
+          3,
+          5,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          103,
+          8,
+          1493,
+          52,
+          16,
+          7,
+          64,
+          26,
+          30,
+          1
+        ],
+        [
+          60,
+          7,
+          34,
+          1236,
+          37,
+          22,
+          34,
+          55,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          44,
+          1411,
+          0,
+          0,
+          35,
+          9,
+          0
+        ],
+        [
+          24,
+          49,
+          42,
+          14,
+          1,
+          1005,
+          63,
+          0,
+          2,
+          0
+        ],
+        [
+          153,
+          0,
+          153,
+          66,
+          14,
+          75,
+          1009,
+          29,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          10,
+          89,
+          3,
+          12,
+          1680,
+          0,
+          0
+        ],
+        [
+          6,
+          4,
+          12,
+          47,
+          3,
+          31,
+          0,
+          2,
+          1376,
+          19
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          7,
+          1791
+        ]
+      ]
+    },
+    {
+      "arch": "small_cnn",
+      "bands": "rgb",
+      "init": "scratch",
+      "seeds": 3,
+      "run_ids": [
+        "cla-eurosat-small_cnn-rgb-scratch-s0-91d7d83f",
+        "cla-eurosat-small_cnn-rgb-scratch-s1-4b5d9376",
+        "cla-eurosat-small_cnn-rgb-scratch-s2-8b023493"
+      ],
+      "parameters": 391466,
+      "train_samples": 4000,
+      "checkpoint_mb": 1.6,
+      "accuracy": {
+        "mean": 0.7743827160493827,
+        "std": 0.00463086403296572,
+        "values": [
+          0.77759,
+          0.76907,
+          0.77648
+        ]
+      },
+      "macro_precision": {
+        "mean": 0.7669657012629618,
+        "std": 0.0032097914470570602,
+        "values": [
+          0.76971,
+          0.76343,
+          0.76776
+        ]
+      },
+      "macro_recall": {
+        "mean": 0.7709222222222222,
+        "std": 0.003952261424851567,
+        "values": [
+          0.7742,
+          0.76653,
+          0.77203
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.7667408661063017,
+        "std": 0.004246656777342672,
+        "values": [
+          0.76965,
+          0.76187,
+          0.7687
+        ]
+      },
+      "weighted_f1": {
+        "mean": 0.7720200707768777,
+        "std": 0.004310710236416466,
+        "values": [
+          0.77508,
+          0.76709,
+          0.7739
+        ]
+      },
+      "per_class_f1": {
+        "AnnualCrop": 0.7884,
+        "Forest": 0.8826,
+        "HerbaceousVegetation": 0.6559,
+        "Highway": 0.617,
+        "Industrial": 0.8958,
+        "Pasture": 0.7565,
+        "PermanentCrop": 0.6206,
+        "Residential": 0.9236,
+        "River": 0.6683,
+        "SeaLake": 0.8588
+      },
+      "confusion": [
+        [
+          1446,
+          18,
+          26,
+          36,
+          0,
+          67,
+          94,
+          3,
+          47,
+          63
+        ],
+        [
+          0,
+          1578,
+          3,
+          0,
+          0,
+          60,
+          0,
+          0,
+          37,
+          122
+        ],
+        [
+          42,
+          0,
+          1075,
+          96,
+          39,
+          1,
+          334,
+          109,
+          81,
+          23
+        ],
+        [
+          104,
+          2,
+          86,
+          932,
+          47,
+          56,
+          93,
+          46,
+          125,
+          9
+        ],
+        [
+          2,
+          0,
+          1,
+          43,
+          1423,
+          0,
+          4,
+          22,
+          5,
+          0
+        ],
+        [
+          29,
+          17,
+          44,
+          37,
+          0,
+          968,
+          68,
+          0,
+          33,
+          4
+        ],
+        [
+          74,
+          0,
+          173,
+          172,
+          91,
+          19,
+          953,
+          2,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          17,
+          60,
+          1,
+          0,
+          1704,
+          2,
+          0
+        ],
+        [
+          98,
+          18,
+          50,
+          188,
+          17,
+          150,
+          25,
+          4,
+          930,
+          20
+        ],
+        [
+          73,
+          143,
+          4,
+          0,
+          0,
+          37,
+          0,
+          0,
+          7,
+          1536
+        ]
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "question": "bands",
+      "from": "small_cnn/rgb/scratch",
+      "to": "small_cnn/ms/scratch",
+      "difference": 0.11508473709786382,
+      "low": 0.08575367794584207,
+      "high": 0.14843997502780618,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "bands",
+      "from": "resnet18/rgb/scratch",
+      "to": "resnet18/ms/scratch",
+      "difference": 0.11487548252237456,
+      "low": 0.08587022343879912,
+      "high": 0.14728835009472205,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "bands",
+      "from": "efficientnet_b0/rgb/scratch",
+      "to": "efficientnet_b0/ms/scratch",
+      "difference": 0.1491214287741195,
+      "low": 0.12014968001429441,
+      "high": 0.18027818597667192,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "architecture",
+      "from": "small_cnn/rgb/scratch",
+      "to": "resnet18/rgb/scratch",
+      "difference": -0.021286565646157607,
+      "low": -0.037154849886805244,
+      "high": -0.004861206944663256,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "architecture",
+      "from": "small_cnn/rgb/scratch",
+      "to": "efficientnet_b0/rgb/scratch",
+      "difference": -0.10992717273261177,
+      "low": -0.13703909588938754,
+      "high": -0.08041552650067788,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "architecture",
+      "from": "resnet18/rgb/scratch",
+      "to": "efficientnet_b0/rgb/scratch",
+      "difference": -0.08864060708645416,
+      "low": -0.11434610435219013,
+      "high": -0.06096138110985147,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "architecture",
+      "from": "small_cnn/ms/scratch",
+      "to": "resnet18/ms/scratch",
+      "difference": -0.021495820221646866,
+      "low": -0.03559108753738507,
+      "high": -0.007990659545318959,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "architecture",
+      "from": "small_cnn/ms/scratch",
+      "to": "efficientnet_b0/ms/scratch",
+      "difference": -0.0758904810563561,
+      "low": -0.09730047884675956,
+      "high": -0.05580416029718482,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    },
+    {
+      "question": "architecture",
+      "from": "resnet18/ms/scratch",
+      "to": "efficientnet_b0/ms/scratch",
+      "difference": -0.05439466083470923,
+      "low": -0.07438636713268953,
+      "high": -0.03755319638018911,
+      "groups": 256,
+      "seeds": [
+        3,
+        3
+      ],
+      "conclusive": true
+    }
+  ],
+  "leakage": {
+    "spatial": {
+      "accuracy": {
+        "mean": 0.8642592592592592,
+        "std": 0.005934600132948934,
+        "values": [
+          0.85815,
+          0.87,
+          0.86463
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.8603297829825186,
+        "std": 0.005291146812585738,
+        "values": [
+          0.85513,
+          0.86571,
+          0.86014
+        ]
+      },
+      "run_ids": [
+        "cla-eurosat-resnet18-ms-scratch-s0-ef36a05e",
+        "cla-eurosat-resnet18-ms-scratch-s1-da9f779d",
+        "cla-eurosat-resnet18-ms-scratch-s2-7d465976"
+      ]
+    },
+    "random": {
+      "accuracy": {
+        "mean": 0.9098765432098764,
+        "std": 0.005345835825829892,
+        "values": [
+          0.91296,
+          0.91296,
+          0.9037
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.9077005720584163,
+        "std": 0.005277668091586552,
+        "values": [
+          0.91054,
+          0.91095,
+          0.90161
+        ]
+      },
+      "run_ids": [
+        "cla-eurosat-resnet18-ms-scratch-s0-0f780088",
+        "cla-eurosat-resnet18-ms-scratch-s1-8e964fc8",
+        "cla-eurosat-resnet18-ms-scratch-s2-34956f71"
+      ]
+    }
+  }
+}
