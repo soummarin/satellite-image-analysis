@@ -10,7 +10,7 @@ software but have not been trained on real data, so no performance is claimed fo
 
 ![Demo of the main pages](docs/demo/demo.gif)
 
-Recorded from the local app: a real EuroSAT test patch, classified by the small CNN shipped in this repository.
+Recorded from the local app: two real EuroSAT test patches, classified by the small CNN shipped in this repository. Waiting time is cut.
 
 ## What is finished and what is planned
 
