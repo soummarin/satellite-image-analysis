@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+
+/* A survey sheet: cool paper, green-black ink, hydrography blue, and the magenta that
+   aeronautical charts reserve for what a reader must act on. */
+@theme {
+  --color-sheet: #f8faf9;
+  --color-margin: #e4ebe8;
+  --color-rule: #b9c6c1;
+  --color-ink: #16302b;
+  --color-quiet: #52655f;
+  --color-water: #2f6f9f;
+  --color-overprint: #a82367;
+  --color-ochre: #a87400;
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-margin text-ink font-sans antialiased;
+    font-size: 15px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem);
+    font-weight: 600;
+    font-stretch: 118%;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  h2 {
+    font-size: 1.1875rem;
+    font-weight: 600;
+    font-stretch: 112%;
+    line-height: 1.3;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-overprint);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  select,
+  label[for],
+  summary {
+    cursor: pointer;
+  }
+  table {
+    @apply w-full border-collapse text-left;
+  }
+  th {
+    @apply text-quiet border-ink border-b py-1.5 pr-4 align-bottom font-medium;
+  }
+  td {
+    @apply border-rule border-b py-1.5 pr-4 align-top;
+  }
+  a:not([class]) {
+    @apply text-water underline underline-offset-2;
+  }
+}
+
+@layer components {
+  .action {
+    @apply bg-overprint text-sheet px-4 py-2 font-semibold hover:brightness-110 disabled:bg-rule disabled:text-quiet disabled:hover:brightness-100;
+  }
+  .minor {
+    @apply border-ink bg-sheet hover:bg-margin border px-3 py-1.5 font-medium disabled:opacity-50;
+  }
+  .field {
+    @apply border-quiet bg-sheet w-full border px-2.5 py-2;
+  }
+  .prose-line {
+    max-width: 66ch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
