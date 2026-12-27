@@ -1,0 +1,7 @@
+extends: change_detection.yaml
+dataset: levir_cd
+bands: rgb
+image_size: 256
+gsd_m: 0.5
+level: aerial-rgb
+train: {epochs: 40, batch_size: 16, crop: 256, crops_per_image: 4}

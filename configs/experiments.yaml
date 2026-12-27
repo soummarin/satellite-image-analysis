@@ -1,0 +1,34 @@
+# The full matrix (77 runs). Lower priority numbers run first.
+# Cut from the bottom when the budget is short: tuning, LEVIR-CD, then pretrained segmentation.
+budget_gpu_hours: 60
+studies:
+  - {tag: cls_main, priority: 1, config: classification.yaml, seeds: [0, 1, 2],
+     grid: {model.arch: [small_cnn, resnet18, efficientnet_b0], bands: [rgb, ms]}}
+  - {tag: seg_main, priority: 2, config: segmentation.yaml, seeds: [0, 1, 2],
+     grid: {model.arch: [unet, deeplabv3plus, segformer_b0]}}
+  - {tag: chg_main, priority: 3, config: change_detection.yaml, seeds: [0, 1, 2],
+     grid: {model.arch: [siamese_unet, compact_changeformer], bands: [rgb, ms]}}
+  - {tag: seg_holdout, priority: 4, config: segmentation.yaml, seeds: [0, 1, 2],
+     set: {hold_out: eastern_1}}
+  - {tag: cls_leakage, priority: 4, config: classification.yaml, seeds: [0, 1, 2],
+     set: {split: random_v1}}
+  - {tag: ensemble_cls, priority: 5, config: classification.yaml, seeds: [3, 4]}
+  - {tag: ensemble_seg, priority: 5, config: segmentation.yaml, seeds: [3, 4]}
+  - {tag: ensemble_chg, priority: 5, config: change_detection.yaml, seeds: [3, 4]}
+  - {tag: cls_pretrained, priority: 6, config: classification.yaml, seeds: [0, 1, 2],
+     set: {model.init: ssl4eo}, grid: {bands: [rgb, ms]}}
+  - {tag: seg_pretrained, priority: 6, config: segmentation.yaml, seeds: [0, 1, 2],
+     set: {model.init: ssl4eo}, grid: {model.arch: [unet, deeplabv3plus]}}
+  - {tag: levir_main, priority: 7, config: change_levir.yaml, seeds: [0, 1, 2],
+     grid: {model.arch: [siamese_unet, compact_changeformer]}}
+  - {tag: tune_size, priority: 8, config: classification.yaml, seeds: [0],
+     grid: {image_size: [96, 128]}}
+  - {tag: tune_lr, priority: 8, config: classification.yaml, seeds: [0],
+     grid: {train.lr: [0.0003, 0.003]}}
+  - {tag: tune_weights, priority: 8, config: classification.yaml, seeds: [0],
+     set: {train.class_weights: true}}
+  - {tag: tune_noaug, priority: 8, config: classification.yaml, seeds: [0],
+     set: {train.augment: false}}
+  - {tag: tune_bands, priority: 8, config: classification.yaml, seeds: [0], set: {bands: all}}
+  - {tag: tune_dropout, priority: 8, config: classification.yaml, seeds: [0],
+     set: {model.dropout: 0.5}}

@@ -1,0 +1,7 @@
+extends: base.yaml
+task: change_detection
+dataset: oscd
+split: official
+image_size: 96
+model: {arch: siamese_unet}
+train: {epochs: 50, batch_size: 32, lr: 0.0005, dice: 1.0, class_weights: true, crop: 96, crops_per_image: 100, num_workers: 2}

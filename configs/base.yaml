@@ -1,0 +1,26 @@
+# Defaults shared by every experiment. Any value can be overridden with --set key=value.
+tag: null             # groups runs into a study
+device: auto          # auto picks CUDA, then MPS, then CPU
+seed: 0
+split: spatial_v1
+bands: ms             # rgb, ms (10 surface bands) or all
+hold_out: null        # region kept for testing only
+image_size: 64
+gsd_m: 10
+level: L1C
+model: {arch: resnet18, init: scratch, dropout: 0.2}
+train:
+  epochs: 20
+  batch_size: 64
+  accumulate: 1
+  lr: 0.001
+  weight_decay: 0.05
+  augment: true
+  class_weights: false
+  dice: 0.0
+  crop: 256
+  crops_per_image: 1
+  limit: null         # train on a stratified subset
+  val_limit: null     # validate on a subset; the test split is always complete
+  amp: true           # used on CUDA only
+  num_workers: 0

@@ -1,0 +1,6 @@
+extends: base.yaml
+task: segmentation
+dataset: dynamic_world_train
+image_size: 256
+model: {arch: unet}
+train: {epochs: 40, batch_size: 16, lr: 0.0005, dice: 1.0, class_weights: true, crops_per_image: 2, num_workers: 2}

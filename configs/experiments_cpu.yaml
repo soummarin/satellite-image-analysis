@@ -1,0 +1,10 @@
+# The matrix actually executed on a 2-core CPU. Same code, splits and test set as the full study,
+# but 4,000 training patches, 1,500 validation patches and 6 epochs. The test set is complete. Scores are lower than a full run and are labelled so.
+budget_gpu_hours: 0
+defaults: {train.limit: 4000, train.val_limit: 1500, train.epochs: 6, train.batch_size: 64}
+studies:
+  - {tag: cpu_cls_main, priority: 1, config: classification.yaml, seeds: [0, 1, 2],
+     grid: {model.arch: [resnet18, small_cnn, efficientnet_b0], bands: [ms, rgb]}}
+  - {tag: cpu_cls_leakage, priority: 2, config: classification.yaml, seeds: [0, 1, 2],
+     set: {split: random_v1}}
+  - {tag: cpu_ensemble_cls, priority: 3, config: classification.yaml, seeds: [3, 4]}

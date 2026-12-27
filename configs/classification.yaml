@@ -1,0 +1,4 @@
+extends: base.yaml
+task: classification
+dataset: eurosat_ms
+train: {epochs: 30, batch_size: 128}
